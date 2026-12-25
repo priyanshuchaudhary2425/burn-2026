@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#080808" />
+  <radialGradient id="g" cx="50%" cy="62%" r="48%">
+    <stop offset="0%" stop-color="#FFB347" stop-opacity="0.45" />
+    <stop offset="48%" stop-color="#FF6A00" stop-opacity="0.2" />
+    <stop offset="100%" stop-color="#080808" stop-opacity="0" />
+  </radialGradient>
+  <rect width="64" height="64" rx="14" fill="url(#g)" />
+  <path
+    d="M33.2 13C33.8 20.4 27.6 24.4 27.6 31.2C27.6 35.1 30.2 38.1 33.4 38.1C36.9 38.1 39.2 35.4 39.2 31.9C39.2 28.6 37.5 26.2 36.2 24.4C41.8 27.2 45.2 32.8 45.2 38.6C45.2 46.1 39.2 51.4 31.9 51.4C24.5 51.4 18.8 45.9 18.8 38.3C18.8 30.5 25.1 22.8 33.2 13Z"
+    fill="url(#flame)"
+  />
+  <defs>
+    <linearGradient id="flame" x1="32" y1="13" x2="32" y2="51.4" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFB347" />
+      <stop offset="55%" stop-color="#FF6A00" />
+      <stop offset="100%" stop-color="#FF2D00" />
+    </linearGradient>
+  </defs>
+</svg>
